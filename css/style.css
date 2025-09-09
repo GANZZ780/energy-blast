@@ -1,0 +1,79 @@
+ :root {
+      --bg: #050a16;
+      --card: #0B1224;
+      --line: rgba(255, 255, 255, .08);
+    }
+
+    html {
+      scroll-behavior: smooth
+    }
+
+    .grad-text {
+      background: linear-gradient(90deg, #22d3ee, #60a5fa, #34d399);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent
+    }
+
+    .glass {
+      background: linear-gradient(180deg, rgba(255, 255, 255, .06), rgba(255, 255, 255, .02));
+      border: 1px solid var(--line);
+      backdrop-filter: blur(8px)
+    }
+
+    .shine {
+      background: linear-gradient(110deg, transparent 0, rgba(255, 255, 255, .12) 45%, transparent 60%);
+      background-size: 200% 100%
+    }
+
+    .ring-gradient {
+      box-shadow: inset 0 0 0 2px rgba(34, 211, 238, .35), 0 0 60px rgba(34, 211, 238, .15)
+    }
+
+    .hero-bg {
+      background: radial-gradient(1200px 600px at 10% -20%, rgba(34, 211, 238, .20), transparent 50%),
+        radial-gradient(900px 500px at 90% -10%, rgba(59, 130, 246, .18), transparent 40%),
+        linear-gradient(180deg, #051029, #050a16 30%, #050a16 70%, #040816)
+    }
+
+    .grid-lines {
+      background-image: linear-gradient(var(--line) 1px, transparent 1px), linear-gradient(90deg, var(--line) 1px, transparent 1px);
+      background-size: 40px 40px
+    }
+
+    .card-hover {
+      transition: transform .25s ease, box-shadow .25s ease
+    }
+
+    .card-hover:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 14px 40px rgba(2, 132, 199, .18)
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: .5rem;
+      padding: .72rem 1rem;
+      border-radius: .9rem;
+      font-weight: 600;
+      border: 1px solid rgba(255, 255, 255, .12)
+    }
+
+    .btn-primary {
+      background: linear-gradient(90deg, #06b6d4, #60a5fa);
+      color: #001;
+    }
+
+    .btn-ghost {
+      background: rgba(255, 255, 255, .05);
+      color: #e6f9ff
+    }
+
+    .tag {
+      padding: .25rem .55rem;
+      border-radius: .65rem;
+      border: 1px solid rgba(255, 255, 255, .12);
+      font-size: .75rem;
+      opacity: .9
+    }
